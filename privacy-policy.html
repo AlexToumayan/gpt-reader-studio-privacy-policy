@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPT Reader Studio Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --line: #dbe1ea;
+        --accent: #2563eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "Segoe UI", sans-serif;
+        background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+        color: var(--text);
+      }
+
+      main {
+        width: min(860px, calc(100vw - 32px));
+        margin: 40px auto;
+        padding: 28px 30px;
+        border-radius: 24px;
+        background: var(--card);
+        box-shadow:
+          0 24px 60px rgba(15, 23, 42, 0.12),
+          0 0 0 1px rgba(219, 225, 234, 0.95);
+      }
+
+      h1,
+      h2 {
+        letter-spacing: -0.03em;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 38px;
+      }
+
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 22px;
+      }
+
+      p,
+      li {
+        font-size: 16px;
+        line-height: 1.65;
+        color: var(--muted);
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.95em;
+        color: var(--accent);
+      }
+
+      .meta {
+        margin: 0 0 22px;
+        color: var(--muted);
+      }
+
+      .note {
+        padding: 14px 16px;
+        border-radius: 16px;
+        border: 1px solid var(--line);
+        background: #f8fafc;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>GPT Reader Studio Privacy Policy</h1>
+      <p class="meta">Last updated: March 31, 2026</p>
+
+      <p>
+        GPT Reader Studio is a Chrome extension that reads selected webpage text
+        aloud, provides Reader Mode and Word Focus reading tools, and includes
+        built-in Pomodoro and task-list features.
+      </p>
+
+      <h2>What data the extension accesses</h2>
+      <ul>
+        <li>
+          <strong>Website content selected by the user:</strong> when you
+          highlight text or run Reader Mode, the extension accesses that text so
+          it can read it aloud or display reading overlays.
+        </li>
+        <li>
+          <strong>OpenAI API key:</strong> if you choose OpenAI voice mode, you
+          may enter your own OpenAI API key in the extension settings.
+        </li>
+        <li>
+          <strong>Extension settings and state:</strong> the extension stores
+          settings such as selected voice engine, voice, speed, task list data,
+          and Pomodoro timer state.
+        </li>
+      </ul>
+
+      <h2>How data is used</h2>
+      <ul>
+        <li>
+          Selected or extracted webpage text is used only to provide the reading
+          feature, including read-aloud playback, Reader Mode, Word Focus, and
+          spoken-word highlighting.
+        </li>
+        <li>
+          The OpenAI API key is used only to authenticate requests to OpenAI
+          when the user chooses OpenAI voice mode.
+        </li>
+        <li>
+          Task data, timer state, and reader settings are used only to make the
+          extension function across popup closes and browser restarts.
+        </li>
+      </ul>
+
+      <h2>When data leaves the device</h2>
+      <p>
+        In <strong>Browser / system voice</strong> mode, read-aloud processing
+        stays on-device using Chrome or system text-to-speech features.
+      </p>
+      <p>
+        In <strong>OpenAI voice</strong> mode, the text you choose to read is
+        sent to <code>https://api.openai.com/v1/audio/speech</code> so OpenAI
+        can generate speech audio. Your OpenAI API key is sent with that request
+        as authentication.
+      </p>
+      <p>
+        GPT Reader Studio does not send selected text, tasks, timer data, or
+        settings to any developer-operated server.
+      </p>
+
+      <h2>Where data is stored</h2>
+      <ul>
+        <li>
+          Reader settings, including the optional OpenAI API key, are stored in
+          Chrome extension storage using Chrome sync storage.
+        </li>
+        <li>
+          Pomodoro timer state, completion alerts, and task list items are
+          stored in Chrome extension storage on the user’s browser profile using
+          local extension storage.
+        </li>
+      </ul>
+
+      <h2>Data sharing</h2>
+      <p>
+        GPT Reader Studio does not sell personal data and does not transfer user
+        data to third parties except as needed to provide the requested feature.
+        The only third-party transfer performed by the extension is to OpenAI
+        when the user explicitly enables OpenAI voice mode.
+      </p>
+
+      <h2>Analytics and tracking</h2>
+      <p>
+        GPT Reader Studio does not use analytics, advertising trackers, or
+        third-party telemetry services.
+      </p>
+
+      <h2>User control</h2>
+      <ul>
+        <li>You can use Browser / system voice mode without any OpenAI account.</li>
+        <li>
+          You can remove the OpenAI API key from the extension settings at any
+          time.
+        </li>
+        <li>
+          You can clear extension data through Chrome’s extension management and
+          browser storage controls.
+        </li>
+      </ul>
+
+      <h2>Remote code</h2>
+      <p>
+        GPT Reader Studio does not load or execute remote code. All extension
+        JavaScript shipped to users is packaged with the extension itself.
+      </p>
+
+      <h2>Contact</h2>
+      <p class="note">
+        For privacy questions about GPT Reader Studio, contact the publisher at
+        the email address listed on the Chrome Web Store developer profile.
+      </p>
+    </main>
+  </body>
+</html>
